@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aprende a Programar | Luis Tamayo</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #0f172a; color: #e2e8f0; line-height: 1.6; }
+
+  /* BARRA SUPERIOR DE AUTOR - TU FIRMA */
+  .barra-autor {
+    background: linear-gradient(90deg, #000000, #1e293b, #000000);
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 2px solid #facc15;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .autor-izq { display: flex; align-items: center; gap: 12px; }
+  .avatar {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; font-weight: bold; color: white;
+    border: 2px solid #facc15;
+  }
+  .autor-izq b { font-size: 16px; color: white; letter-spacing: 0.5px; }
+  .autor-izq span { display: block; font-size: 12px; color: #facc15; }
+  .badge {
+    background: #facc15; color: #000; font-weight: bold; font-size: 12px;
+    padding: 6px 12px; border-radius: 20px; text-align: center;
+  }
+  .badge small { display: block; font-weight: normal; font-size: 10px; }
+
+  header { background: linear-gradient(135deg, #2563eb, #7c3aed); padding: 60px 20px; text-align: center; }
+  header h1 { font-size: 48px; margin-bottom: 10px; }
+  header p { font-size: 19px; opacity: 0.9; max-width: 700px; margin: 0 auto; }
+  .firma-header {
+    margin-top: 20px; display: inline-block; background: rgba(0,0,0,0.35);
+    padding: 10px 20px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.4);
+    font-size: 14px;
+  }
+  .firma-header b { color: #facc15; }
+  header button { margin-top: 20px; padding: 14px 28px; font-size: 17px; font-weight: bold; border: none; border-radius: 50px; background: #fff; color: #2563eb; cursor: pointer; }
+  header button:hover { background: #facc15; color: #000; }
+  nav { background: #1e293b; padding: 15px; text-align: center; position: sticky; top: 66px; z-index: 10; }
+  nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+  nav a:hover { color: #facc15; }
+  .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+  h2 { font-size: 30px; color: #facc15; margin: 40px 0 15px; }
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 20px; }
+  .card { background: #1e293b; padding: 25px; border-radius: 16px; border: 1px solid #334155; transition: 0.3s; }
+  .card:hover { transform: translateY(-5px); border-color: #2563eb; }
+  .card h3 { font-size: 22px; margin-bottom: 8px; }
+  .card span { display: inline-block; background: #2563eb; padding: 4px 12px; border-radius: 20px; font-size: 13px; margin-bottom: 10px; }
+  .pasos { background: #1e293b; border-radius: 16px; padding: 30px; margin-top: 20px; }
+  .paso { display: flex; gap: 15px; margin-bottom: 20px; align-items: flex-start; }
+  .numero { background: #facc15; color: #000; width: 40px; height: 40px; min-width: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 20px; }
+  .ejemplo { background: #020617; border-radius: 12px; padding: 20px; margin-top: 15px; overflow-x: auto; }
+  .ejemplo pre { color: #4ade80; font-size: 15px; }
+  .quiz { background: linear-gradient(135deg, #059669, #0d9488); padding: 30px; border-radius: 16px; margin-top: 30px; text-align: center; }
+  .quiz button { margin: 10px 5px; padding: 12px 20px; border: none; border-radius: 10px; cursor: pointer; font-weight: bold; background: white; }
+  .quiz button:hover { background: #facc15; }
+  #resultado { margin-top: 15px; font-weight: bold; font-size: 18px; }
+  footer { text-align: center; padding: 30px; opacity: 0.9; background: #020617; }
+  footer b { color: #facc15; }
+  @media (max-width: 600px) { header h1 { font-size: 32px; } nav { top: 88px; } }
+</style>
+</head>
+<body>
+
+<!-- ===== TU BARRA DE AUTOR ARRIBA DE TODO ===== -->
+<div class="barra-autor">
+  <div class="autor-izq">
+    <div class="avatar">LT</div>
+    <div>
+      <b>CREADO Y ELABORADO POR LUIS TAMAYO</b>
+      <span>© 2026 • Todos los derechos reservados</span>
+    </div>
+  </div>
+  <div class="badge">
+    ✅ CONTENIDO BUSCADO Y GENERADO
+    <small>A TRAVÉS DE MEDIOS INFORMÁTICOS</small>
+  </div>
+</div>
+
+<header>
+  <h1>💻 Aprende a Programar desde Cero</h1>
+  <p>La guía más fácil para entender qué es programar, qué lenguaje elegir y cómo empezar hoy mismo, aunque nunca hayas escrito una línea de código.</p>
+  <br>
+  <div class="firma-header">Página creada y elaborada por <b>Luis Tamayo</b> • Contenido buscado y generado a través de medios informáticos</div>
+  <br>
+  <button onclick="empezar()">¡Quiero empezar ahora!</button>
+</header>
+
+<nav>
+  <a href="#que-es">¿Qué es?</a>
+  <a href="#lenguajes">Lenguajes</a>
+  <a href="#ruta">Ruta</a>
+  <a href="#ejemplo">Ejemplo</a>
+  <a href="#quiz">Quiz</a>
+</nav>
+
+<div class="container">
+
+  <h2 id="que-es">1. ¿Qué es programar?</h2>
+  <p>Programar es darle <b>órdenes a una computadora</b> para que haga algo por ti. Como cuando le dices a alguien: "ve a la tienda, compra un jabón y regresa". La computadora solo hace lo que tú le escribas, paso por paso.</p>
+  <p style="margin-top:10px;">Con programación se hacen: páginas web, videojuegos, apps como WhatsApp, TikTok, y hasta los robots.</p>
+
+  <h2 id="lenguajes">2. ¿Qué lenguaje aprendo primero?</h2>
+  <div class="card-grid">
+    <div class="card">
+      <span>PARA PÁGINAS WEB</span>
+      <h3>HTML + CSS + JavaScript</h3>
+      <p>Para crear páginas como esta. Es lo más fácil para empezar. HTML es la estructura, CSS es el diseño y JavaScript es lo que se mueve.</p>
+      <p><b>Dificultad:</b> ⭐ Fácil</p>
+    </div>
+    <div class="card">
+      <span>PARA TODO</span>
+      <h3>Python 🐍</h3>
+      <p>El más usado para empezar. Sirve para apps, inteligencia artificial, videojuegos y automatizar tareas. Su código se parece al inglés.</p>
+      <p><b>Dificultad:</b> ⭐ Fácil</p>
+    </div>
+    <div class="card">
+      <span>PARA VIDEOJUEGOS</span>
+      <h3>C# / C++ 🎮</h3>
+      <p>Si quieres hacer juegos como en Unity o Unreal. Es más difícil, pero ganas más dinero si lo dominas.</p>
+      <p><b>Dificultad:</b> ⭐⭐⭐ Difícil</p>
+    </div>
+  </div>
+
+  <h2 id="ruta">3. Tu ruta en 5 pasos</h2>
+  <div class="pasos">
+    <div class="paso"><div class="numero">1</div><div><b>Entiende la lógica:</b> Aprende qué es una variable, una condición (si pasa esto, haz esto) y un ciclo (repite esto).</div></div>
+    <div class="paso"><div class="numero">2</div><div><b>Elige un lenguaje:</b> Te recomendamos empezar con HTML + JavaScript o Python.</div></div>
+    <div class="paso"><div class="numero">3</div><div><b>Practica 30 min al día:</b> No sirve ver 10 videos, sirve escribir código tú mismo.</div></div>
+    <div class="paso"><div class="numero">4</div><div><b>Haz mini proyectos:</b> Una calculadora, una página de tu tienda, un juego de adivinar el número.</div></div>
+    <div class="paso"><div class="numero">5</div><div><b>Publica y sigue:</b> Sube tus proyectos a GitHub y presume lo que hiciste.</div></div>
+  </div>
+
+  <h2 id="ejemplo">4. Tu primer código en vivo</h2>
+  <p>Mira, esto es JavaScript. Dale clic al botón y verás magia:</p>
+  <div class="ejemplo">
+    <pre>let nombre = "Luis Tamayo";
+alert("Hola " + nombre + ", ¡ya estás programando!");</pre>
+  </div>
+  <button onclick="saludar()" style="margin-top:15px; padding:12px 20px; border-radius:10px; border:none; background:#2563eb; color:white; font-weight:bold; cursor:pointer;">Probar mi primer código</button>
+
+  <h2>5. ¿Cuánto gana un programador?</h2>
+  <p>En México un programador junior gana entre <b>$12,000 y $20,000 al mes</b>, y trabajando para empresas de USA puede ganar mucho más. Todo depende de cuánto practiques.</p>
+
+  <div class="quiz" id="quiz">
+    <h2 style="color:white; margin:0;">🎯 Mini Quiz</h2>
+    <p style="margin:10px 0;">¿Qué lenguaje es mejor para empezar si nunca has programado?</p>
+    <button onclick="responder('Python')">Python</button>
+    <button onclick="responder('C++')">C++</button>
+    <button onclick="responder('Ensamblador')">Ensamblador</button>
+    <p id="resultado"></p>
+  </div>
+
+</div>
+
+<footer>
+  Página creada y elaborada por <b>Luis Tamayo</b><br>
+  Contenido buscado y generado a través de medios informáticos • 2026
+</footer>
+
+<script>
+  function empezar() {
+    alert("¡Perfecto camarada! Empieza por el paso 1 y baja para ver la ruta.");
+    document.getElementById('que-es').scrollIntoView({behavior: 'smooth'});
+  }
+  function saludar() {
+    let nombre = prompt("¿Cómo te llamas, camarada?");
+    if(nombre) { alert("Hola " + nombre + ", ¡ya estás programando! 🎉"); }
+  }
+  function responder(respuesta) {
+    let r = document.getElementById('resultado');
+    if(respuesta === 'Python') {
+      r.textContent = "✅ ¡Correcto! Python es el más fácil para empezar.";
+    } else {
+      r.textContent = "❌ Ese es más difícil. Intenta con Python.";
+    }
+  }
+</script>
+
+</body>
+</html>
